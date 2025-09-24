@@ -1,0 +1,96 @@
+<!-- Change the footer to all uppercase in html (1) -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Practice Set - Question 5</title>
+
+  <!-- Link to Google Font: Baloo Bhai -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhai&display=swap" rel="stylesheet">
+
+  <style>
+    /* Remove default spacing */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      padding: 20px;
+    }
+
+    /* Red outer box */
+    .outer {
+      border: 3px solid red;
+      padding: 15px;
+      margin: 0 auto;
+      max-width: 600px;
+    }
+
+    /* Black navbar */
+    .navbar {
+      background-color: black;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      font-size: 18px;
+    }
+
+    /* Green boxes container */
+    .boxes {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    /* Individual green box */
+    .box {
+      background-color: green;
+      height: 100px;
+      flex: 1;
+    }
+
+    /* Footer styling */
+    .footer {
+      margin-top: 20px;
+      padding: 12px;
+      background-color: #333;
+      color: white;
+      text-align: center;
+      font-family: 'Baloo Bhai', cursive;
+      text-transform: uppercase; /* Makes text ALL UPPERCASE */
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Red outer container -->
+  <div class="outer">
+
+    <!-- Black navbar -->
+    <div class="navbar">
+      Black Navbar
+    </div>
+
+    <!-- Three green boxes inside -->
+    <div class="boxes">
+      <div class="box"></div>
+      <div class="box"></div>
+      <div class="box"></div>
+    </div>
+
+  </div>
+
+  <!-- Footer with Google Font and Uppercase text -->
+  <div class="footer">
+    this is the footer
+  </div>
+
+</body>
+</html>

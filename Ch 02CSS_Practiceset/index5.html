@@ -1,0 +1,27 @@
+<!-- verify that the background shorthand property works with some of the values skipped. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Background Shorthand Test</title>
+  <style>
+    .box {
+      width: 400px;
+      height: 300px;
+      /* Using background shorthand with some values skipped:
+         Here, we provide only image, color, and position. */
+      background: url('https://via.placeholder.com/400x300') center no-repeat;
+      background-color: lightgray;
+      border: 2px solid black;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <p style="padding: 10px;">Background shorthand with some values skipped</p>
+  </div>
+
+</body>
+</html>

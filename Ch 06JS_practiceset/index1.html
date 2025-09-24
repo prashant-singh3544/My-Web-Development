@@ -1,0 +1,22 @@
+<!-- Write a javascript program using prompt fuction to take input of age as a value from the user and use alerts to tell him if he can drive  -->
+
+
+<script>
+
+// Ask the user to enter their age
+let age = prompt("Please enter your age:");
+
+// Convert the input to a number
+age = Number(age);
+
+// Check if the input is a valid number
+if (isNaN(age)) {
+    alert("That's not a valid number. Please refresh and enter a valid age.");
+} else {
+    // Determine driving eligibility
+    if (age >= 18) {
+        alert("Yes, you can drive!");
+    } else {
+        alert("Sorry, you are not allowed to drive yet.");
+    }
+}

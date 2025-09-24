@@ -1,0 +1,84 @@
+<!-- Create a website which is capable for storing bookmarks of your favorite website using event listners??  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bookmark Manager</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #f5f5f5;
+    }
+    h2 {
+      color: #333;
+    }
+    input {
+      padding: 10px;
+      margin: 5px;
+      width: 250px;
+    }
+    button {
+      padding: 10px 15px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+    .bookmark-list {
+      margin-top: 20px;
+    }
+    .bookmark-list a {
+      display: block;
+      margin: 6px 0;
+      text-decoration: none;
+      color: #007acc;
+    }
+    .bookmark-list a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<h2>My Bookmarks</h2>
+
+<input type="text" id="siteName" placeholder="Enter website name" />
+<input type="text" id="siteURL" placeholder="Enter website URL (with https)" />
+<button id="saveBtn">Save Bookmark</button>
+
+<div class="bookmark-list" id="bookmarkList"></div>
+
+<script>
+  // Add event listener to the Save button
+  document.getElementById("saveBtn").addEventListener("click", function () {
+    const name = document.getElementById("siteName").value.trim();
+    const url = document.getElementById("siteURL").value.trim();
+
+    // Basic validation
+    if (!name || !url.startsWith("http")) {
+      alert("Please enter a valid name and a URL starting with http or https");
+      return;
+    }
+
+    // Create a new anchor element
+    const link = document.createElement("a");
+    link.href = url;
+    link.textContent = name;
+    link.target = "_blank"; // open in new tab
+
+    // Append it to the bookmark list
+    document.getElementById("bookmarkList").appendChild(link);
+
+    // Clear input fields
+    document.getElementById("siteName").value = "";
+    document.getElementById("siteURL").value = "";
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!-- Write a javascript program to change the bg of all <li> tage to cyan ??  -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Change LI Background</title>
+</head>
+<body>
+
+<ul>
+  <li>Item 1</li>
+  <li>Item 2</li>
+  <li>Item 3</li>
+  <li>Item 4</li>
+</ul>
+
+<script>
+  // Select all <li> elements
+  const listItems = document.querySelectorAll('li');
+
+  // Loop through each and change background to cyan
+  listItems.forEach(item => {
+    item.style.backgroundColor = 'cyan';
+  });
+</script>
+
+</body>
+</html>

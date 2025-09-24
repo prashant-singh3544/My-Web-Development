@@ -1,0 +1,73 @@
+<!-- Create a website which is capable for storing bookmarks of your favorite website using href? -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bookmark Saver</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background: #f0f8ff;
+    }
+    h1 {
+      color: #333;
+    }
+    input, button {
+      padding: 10px;
+      margin: 5px;
+    }
+    .bookmark-list a {
+      display: block;
+      margin: 8px 0;
+      color: #0077cc;
+      text-decoration: none;
+    }
+    .bookmark-list a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Bookmark Your Favorite Websites</h1>
+
+<!-- Input Fields -->
+<input type="text" id="siteName" placeholder="Website Name" />
+<input type="text" id="siteURL" placeholder="https://example.com" />
+<button onclick="addBookmark()">Save Bookmark</button>
+
+<!-- Output Section -->
+<div class="bookmark-list" id="bookmarks"></div>
+
+<script>
+  function addBookmark() {
+    const name = document.getElementById('siteName').value.trim();
+    const url = document.getElementById('siteURL').value.trim();
+
+    // Basic URL validation
+    if (!name || !url.startsWith('http')) {
+      alert("Please enter a valid name and full URL (include http/https).");
+      return;
+    }
+
+    const bookmarkList = document.getElementById('bookmarks');
+
+    // Create anchor element
+    const link = document.createElement('a');
+    link.href = url;
+    link.textContent = name;
+    link.target = '_blank'; // open in new tab
+
+    // Append to the bookmark list
+    bookmarkList.appendChild(link);
+
+    // Clear input fields
+    document.getElementById('siteName').value = '';
+    document.getElementById('siteURL').value = '';
+  }
+</script>
+
+</body>
+</html>

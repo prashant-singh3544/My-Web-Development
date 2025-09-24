@@ -1,0 +1,100 @@
+<!-- demonstrate the use of list style property using the ul as example. Using html and css. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>List Style Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 2rem;
+    }
+
+    /* Default disc bullet */
+    .list-disc {
+      list-style-type: disc; /* filled circle */
+      margin-bottom: 2rem;
+    }
+
+    /* Circle bullet */
+    .list-circle {
+      list-style-type: circle; /* hollow circle */
+      margin-bottom: 2rem;
+    }
+
+    /* Square bullet */
+    .list-square {
+      list-style-type: square; /* filled square */
+      margin-bottom: 2rem;
+    }
+
+    /* No bullet */
+    .list-none {
+      list-style-type: none; /* removes bullet */
+      margin-bottom: 2rem;
+    }
+
+    /* Image as bullet */
+    .list-image {
+      list-style-image: url('https://cdn-icons-png.flaticon.com/16/616/616408.png');
+      margin-bottom: 2rem;
+    }
+
+    /* Position example: inside */
+    .list-inside {
+      list-style-position: inside;
+      list-style-type: disc;
+      margin-bottom: 2rem;
+    }
+
+    /* Position example: outside */
+    .list-outside {
+      list-style-position: outside;
+      list-style-type: disc;
+      margin-bottom: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>List Style Examples</h1>
+
+  <ul class="list-disc">
+    <li>Disc bullet (default)</li>
+    <li>Used in most unordered lists</li>
+  </ul>
+
+  <ul class="list-circle">
+    <li>Circle bullet</li>
+    <li>Hollow appearance</li>
+  </ul>
+
+  <ul class="list-square">
+    <li>Square bullet</li>
+    <li>Used for strong emphasis</li>
+  </ul>
+
+  <ul class="list-none">
+    <li>No bullet</li>
+    <li>Useful for menu lists</li>
+  </ul>
+
+  <ul class="list-image">
+    <li>Custom image bullet</li>
+    <li>Use small icons (16x16 or 24x24)</li>
+  </ul>
+
+  <ul class="list-inside">
+    <li>Position inside</li>
+    <li>Bullet appears inside the content block</li>
+  </ul>
+
+  <ul class="list-outside">
+    <li>Position outside (default)</li>
+    <li>Bullet appears outside the content block</li>
+  </ul>
+
+</body>
+</html>

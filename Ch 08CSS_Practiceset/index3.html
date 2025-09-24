@@ -1,0 +1,42 @@
+<!-- Create a rotating image animation using CSS.  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rotating Image</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh; /* Full viewport height */
+      background-color: #f0f0f0;
+    }
+
+    /* Image container */
+    .rotate-image {
+      width: 150px;
+      height: 150px;
+      animation: spin 4s linear infinite; /* Animation applied */
+    }
+
+    /* Keyframes define the rotation */
+    @keyframes spin {
+      from {
+        transform: rotate(0deg); /* Start angle */
+      }
+      to {
+        transform: rotate(360deg); /* End angle */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Image to rotate -->
+  <img src="https://tinyjpg.com/images/social/website.jpg" alt="Rotating" class="rotate-image">
+
+</body>
+</html>

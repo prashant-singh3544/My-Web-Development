@@ -1,0 +1,33 @@
+<!-- Write a js program to keep fectching the contents of a website (every 5 seconds)?  -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Auto Fetch Every 5 Seconds</title>
+</head>
+<body>
+
+<h2>Random Joke (updates every 5 seconds)</h2>
+<p id="output">Loading...</p>
+
+<script>
+  // Function to fetch data
+  function fetchData() {
+    fetch("https://api.chucknorris.io/jokes/random")
+      .then(response => response.json())
+      .then(data => {
+        document.getElementById("output").textContent = data.value;
+      })
+      .catch(error => {
+        document.getElementById("output").textContent = "Failed to fetch data.";
+        console.error("Error fetching:", error);
+      });
+  }
+
+  // Fetch every 5 seconds
+  fetchData(); // initial fetch
+  setInterval(fetchData, 5000);
+</script>
+
+</body>
+</html>

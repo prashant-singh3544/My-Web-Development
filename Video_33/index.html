@@ -1,0 +1,82 @@
+  <!-- Create a multicolor website which can change color using CSS Variables -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Multicolor Website</title>
+  <style>
+    :root {
+      --bg-color: #ffffff;
+      --text-color: #000000;
+      --accent-color: #3498db;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      transition: background-color 0.5s, color 0.5s;
+    }
+
+    h1 {
+      color: var(--accent-color);
+    }
+
+    button {
+      margin: 5px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      background-color: var(--accent-color);
+      color: #fff;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #2c80b4;
+    }
+
+    .theme-switcher {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to the Multicolor Website</h1>
+  <p>This website changes its color scheme using CSS Variables. Click a button below to try it!</p>
+
+  <div class="theme-switcher">
+    <button onclick="setTheme('light')">Light Theme</button>
+    <button onclick="setTheme('dark')">Dark Theme</button>
+    <button onclick="setTheme('blue')">Blue Theme</button>
+  </div>
+
+  <script>
+    function setTheme(theme) {
+      const root = document.documentElement;
+
+      if (theme === 'light') {
+        root.style.setProperty('--bg-color', '#ffffff');
+        root.style.setProperty('--text-color', '#000000');
+        root.style.setProperty('--accent-color', '#3498db');
+      } else if (theme === 'dark') {
+        root.style.setProperty('--bg-color', '#1e1e1e');
+        root.style.setProperty('--text-color', '#f1f1f1');
+        root.style.setProperty('--accent-color', '#e74c3c');
+      } else if (theme === 'blue') {
+        root.style.setProperty('--bg-color', '#e0f7fa');
+        root.style.setProperty('--text-color', '#006064');
+        root.style.setProperty('--accent-color', '#0097a7');
+      }
+    }
+  </script>
+
+</body>
+</html>

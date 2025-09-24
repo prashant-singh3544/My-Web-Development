@@ -1,0 +1,38 @@
+<!-- write the same program from previous question using async/ await syntax   -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Load JS with Async/Await</title>
+</head>
+<body>
+
+<script>
+  // Function to load a script using a Promise
+  function loadScript(src) {
+    return new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = src;
+      script.onload = () => resolve(script);
+      script.onerror = () => reject(new Error(`Failed to load script: ${src}`));
+      document.head.appendChild(script);
+    });
+  }
+
+  // Async function to load script and display alert
+  async function loadAndAlert() {
+    try {
+      await loadScript('https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.21/lodash.min.js');
+      alert('Script loaded successfully!');
+      console.log('Lodash version:', _.VERSION); // Confirm the script is loaded
+    } catch (error) {
+      console.error(error);
+    }
+  }
+
+  // Call the async function
+  loadAndAlert();
+</script>
+
+</body>
+</html>

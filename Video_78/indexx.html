@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacking Simulator</title>
+    <style>
+        /* Set up full-screen green background with monospace terminal font */
+        body {
+            background-color: black;
+            color: #00FF00;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 1.2rem;
+            padding: 20px;
+        }
+
+        .line {
+            margin-bottom: 10px;
+        }
+
+        .dots::after {
+            content: '';
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0% { content: ''; }
+            33% { content: '.'; }
+            66% { content: '..'; }
+            100% { content: '...'; }
+        }
+    </style>
+</head>
+<body>
+    <div id="terminal"></div>
+
+    <script>
+        // List of hacking simulation messages
+        const messages = [
+            "Initializing Hacking",
+            "Reading your Files",
+            "Password files Detected",
+            "Sending all passwords and personal files to server",
+            "Cleaning up"
+        ];
+
+        const terminal = document.getElementById("terminal");
+
+        let i = 0;
+
+        function showNextMessage() {
+            if (i >= messages.length) return;
+
+            // Create a div for each message line
+            const line = document.createElement("div");
+            line.classList.add("line", "dots"); // adds blinking dots
+            line.textContent = messages[i];
+
+            terminal.appendChild(line);
+
+            // Scroll to bottom as new messages appear
+            window.scrollTo(0, document.body.scrollHeight);
+
+            // Random delay between 1 to 7 seconds
+            const delay = Math.floor(Math.random() * 7000) + 1000;
+
+            setTimeout(() => {
+                // Stop blinking once message is fully shown
+                line.classList.remove("dots");
+                i++;
+                showNextMessage();
+            }, delay);
+        }
+
+        // Start showing messages
+        showNextMessage();
+    </script>
+</body>
+</html>

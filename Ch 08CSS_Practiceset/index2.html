@@ -1,0 +1,61 @@
+<!-- Create the same progress bar using transition -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Progress Bar with Transition</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: sans-serif;
+      background-color: #f9f9f9;
+    }
+
+    /* Progress bar container */
+    .progress-container {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;               /* Thin bar */
+      background-color: #ddd;
+      z-index: 999;
+    }
+
+    /* Progress bar itself */
+    .progress-bar {
+      width: 0%;                 /* Start at 0 */
+      height: 100%;
+      background-color: #29a3a3;
+      transition: width 3s linear; /* Smooth transition */
+    }
+
+    /* Class to trigger progress */
+    .progress-bar.fill {
+      width: 100%;               /* Expands to full width */
+    }
+  </style>
+</head>
+<body>
+
+  <div class="progress-container">
+    <div class="progress-bar" id="bar"></div>
+  </div>
+
+  <div style="padding: 50px; text-align: center;">
+    <h2>Progress Bar Using CSS Transition</h2>
+    <p>The progress bar above fills smoothly using CSS transition when the page loads.</p>
+  </div>
+
+  <script>
+    // Wait for the page to load fully, then trigger the fill
+    window.addEventListener('load', () => {
+      document.getElementById('bar').classList.add('fill');
+    });
+  </script>
+
+</body>
+</html>

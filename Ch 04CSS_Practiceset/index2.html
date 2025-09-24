@@ -1,0 +1,75 @@
+<!-- Add a google font "Baloo Bhai" to it (1). -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Practice Set Layout</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial;
+    }
+
+    .outer {
+      border: 2px solid red; /* Red border for the main container */
+      padding: 10px;
+      margin: 20px;
+    }
+
+    .navbar {
+      background-color: black; /* Black navbar */
+      color: white;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .boxes {
+      display: flex; /* Places boxes in a row */
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .box {
+      background-color: green; /* Green individual boxes */
+      height: 100px;
+      flex: 1; /* Makes all 3 boxes equal width */
+    }
+
+    
+  </style>
+</head>
+<body>
+
+  <div class="outer"> <!-- Red outer div -->
+    <div class="navbar">Black Navbar</div> <!-- Black navbar -->
+    <div class="boxes">
+      <div class="box"></div> <!-- Green box 1 -->
+      <div class="box"></div> <!-- Green box 2 -->
+      <div class="box"></div> <!-- Green box 3 -->
+    </div>
+  </div>
+
+</body>
+</html>
+
+<head>
+  <!-- Add inside <head> -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhai&display=swap" rel="stylesheet">
+  <style>
+    .footer {
+      font-family: 'Baloo Bhai', cursive; /* Google font */
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Footer below outer div -->
+  <div class="footer">This is the footer</div>
+</body>
+

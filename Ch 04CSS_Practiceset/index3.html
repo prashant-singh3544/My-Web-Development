@@ -1,0 +1,58 @@
+<!-- demonstrate the difference between display : none and Visibility : hidden using a div . using html and css -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Display vs Visibility</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    .container {
+      border: 2px solid #000;
+      padding: 20px;
+    }
+
+    .box {
+      background-color: lightgreen;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #333;
+    }
+
+    .hidden-box {
+      visibility: hidden; /* It is invisible but still takes up space */
+    }
+
+    .none-box {
+      display: none; /* It is removed completely from layout flow */
+    }
+
+    .label {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Difference between <code>display: none</code> and <code>visibility: hidden</code></h2>
+
+  <div class="container">           
+    
+    <div class="label">Visibility: Hidden</div>
+    <div class="box hidden-box">I am invisible but still taking up space</div>
+
+    <div class="label">Display: None</div>
+    <div class="box none-box">I am not visible and not taking any space</div>
+
+    <p>You can see a gap above this text where the first box was (because it still takes space).  
+    But there's no gap for the second box (it is removed from layout).</p>
+    
+  </div>
+
+</body>
+</html>

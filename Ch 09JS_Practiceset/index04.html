@@ -1,0 +1,61 @@
+<!-- Write a program using promise.all() inside an async / await to await for 3 promises . Compare its result with the case where we await these promises one by one ??  -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Promise.all vs Sequential Await</title>
+</head>
+<body>
+
+<script>
+  // Simulate a function that returns a promise resolving after given seconds
+  function delayResult(value, delayInSeconds) {
+    return new Promise((resolve) => {
+      setTimeout(() => {
+        resolve(value);
+      }, delayInSeconds * 1000);
+    });
+  }
+
+  // Use Promise.all to await all at once
+  async function parallelExecution() {
+    const start = performance.now();
+    const p1 = delayResult('First', 2);
+    const p2 = delayResult('Second', 3);
+    const p3 = delayResult('Third', 1);
+
+    const results = await Promise.all([p1, p2, p3]);
+    const end = performance.now();
+
+    console.log('Parallel results:', results);
+    console.log(`Parallel execution time: ${(end - start) / 1000} seconds`);
+  }
+
+  // Await them one by one (sequential)
+  async function sequentialExecution() {
+    const start = performance.now();
+
+    const r1 = await delayResult('First', 2);
+    const r2 = await delayResult('Second', 3);
+    const r3 = await delayResult('Third', 1);
+
+    const end = performance.now();
+
+    console.log('Sequential results:', [r1, r2, r3]);
+    console.log(`Sequential execution time: ${(end - start) / 1000} seconds`);
+  }
+
+  // Run both
+  async function runBoth() {
+    console.log('--- Running with Promise.all ---');
+    await parallelExecution();
+
+    console.log('--- Running with sequential await ---');
+    await sequentialExecution();
+  }
+
+  runBoth();
+</script>
+
+</body>
+</html>

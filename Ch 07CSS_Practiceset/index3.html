@@ -1,0 +1,51 @@
+<!-- Create a webpage which is green on large devices , red on medium and yellow on small devices .  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive Background Color</title>
+  <style>
+    /* Default for small devices: yellow */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: yellow;
+      color: black;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    /* Medium devices: min 600px and up — red */
+    @media (min-width: 600px) {
+      body {
+        background-color: red;
+        color: white;
+      }
+    }
+
+    /* Large devices: min 992px and up — green */
+    @media (min-width: 992px) {
+      body {
+        background-color: green;
+        color: white;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>Responsive Background</h1>
+    <p>Resize the window to see background color change:</p>
+    <ul style="list-style: none; padding: 0;">
+      <li><strong>&lt;600px</strong>: Yellow (mobile)</li>
+      <li><strong>600–991px</strong>: Red (tablet)</li>
+      <li><strong>≥992px</strong>: Green (desktop)</li>
+    </ul>
+  </div>
+</body>
+</html>

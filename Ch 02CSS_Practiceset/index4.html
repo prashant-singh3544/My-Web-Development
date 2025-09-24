@@ -1,0 +1,34 @@
+<!-- create a vertical box and add a fixed non scrolling background to it.  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fixed Background Box</title>
+  <style>
+    .vertical-box {
+      width: 100%;
+      height: 1000px; /* Make it tall to show vertical space */
+      background-image: url('feather.jpg'); /* Replace with your image */
+      background-attachment: fixed;  /* Keeps the background fixed on scroll */
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      border: 2px solid black; /* Optional: for visual boundary */
+      color: white;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="vertical-box">
+    <h2>Vertical Box with Fixed Background</h2>
+    <p>This content scrolls, but the background stays fixed in place.</p>
+    <p>Scroll down to see the effect.</p>
+    <p style="margin-top: 800px;">Bottom of the box.</p>
+  </div>
+
+</body>
+</html>

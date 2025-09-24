@@ -1,0 +1,66 @@
+<!-- Create a HTML form for a travel website to book a vacation. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Vacation Booking Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book your dream vacation with our travel form.">
+</head>
+<body>
+
+    <h1>Book Your Vacation</h1>
+
+    <!-- Semantic structure with <fieldset> and <legend> for accessibility. -->
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Traveler Information</legend>
+
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" required><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone"><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Trip Details</legend>
+
+            <label for="destination">Destination:</label><br>
+            <input type="text" id="destination" name="destination" required><br><br>
+
+            <label for="departure">Departure Date:</label><br>
+            <input type="date" id="departure" name="departure" required><br><br>
+
+            <label for="return">Return Date:</label><br>
+            <input type="date" id="return" name="return" required><br><br>
+
+            <label for="travelers">Number of Travelers:</label><br>
+            <input type="number" id="travelers" name="travelers" min="1" required><br><br>
+
+            <label>Travel Package:</label><br>
+            <input type="radio" id="standard" name="package" value="standard" checked>
+            <label for="standard">Standard</label><br>
+            <input type="radio" id="deluxe" name="package" value="deluxe">
+            <label for="deluxe">Deluxe</label><br>
+            <input type="radio" id="luxury" name="package" value="luxury">
+            <label for="luxury">Luxury</label><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Requests</legend>
+
+            <label for="requests">Special Requests:</label><br>
+            <textarea id="requests" name="requests" rows="4" cols="50"></textarea><br><br>
+        </fieldset>
+
+        <input type="submit" value="Book Now">
+    </form>
+
+</body>
+</html>

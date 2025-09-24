@@ -1,0 +1,63 @@
+<!-- Create a thin progress bar animation for a website using html and css .  -->/
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thin Progress Bar</title>
+  <style>
+    /* Basic reset and styling for body */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+    }
+
+    /* Container for the progress bar */
+    .progress-container {
+      width: 100%;         /* Full width of the screen */
+      height: 4px;         /* Thin height for the bar */
+      background: #ddd;    /* Light gray background */
+      position: fixed;     /* Sticks to top of the screen */
+      top: 0;
+      left: 0;
+      z-index: 1000;       /* Sits on top of other content */
+    }
+
+    /* Actual animated bar */
+    .progress-bar {
+      height: 100%;
+      width: 0%;                     /* Starts from 0% width */
+      background: #29a3a3;           /* Cyan-ish color */
+      animation: fillBar 5s linear forwards; /* Trigger animation */
+    }
+
+    /* Keyframes for fill animation */
+    @keyframes fillBar {
+      from {
+        width: 0%;
+      }
+      to {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Progress bar wrapper -->
+  <div class="progress-container">
+    <!-- The moving part of the bar -->
+    <div class="progress-bar"></div>
+  </div>
+
+  <!-- Content just for visual padding -->
+  <div style="padding: 50px; text-align: center;">
+    <h2>Thin Progress Bar Animation</h2>
+    <p>This is a simple example of a progress bar that animates from 0% to 100% in 5 seconds.</p>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!-- create a dark blue navigation bar with light color items using html and css. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dark Blue Navbar</title>
+  <style>
+    body {
+      margin:0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Navigation bar */
+    .navbar {
+      background-color: #00264d; /* dark blue */
+      overflow: hidden;
+      display: flex;
+      justify-content: space-around;
+      padding: 14px 0;
+    }
+
+    /* Navbar links */
+    .navbar a {
+      color: #f1f1f1; /* light color text */
+      text-decoration: none;
+      padding: 14px 20px;
+      transition: background 0.3s;
+    }
+
+    /* Hover effect */
+    .navbar a:hover {
+      background-color: #005580;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </div>
+
+</body>
+</html>

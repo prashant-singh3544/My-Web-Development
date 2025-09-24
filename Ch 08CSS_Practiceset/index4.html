@@ -1,0 +1,124 @@
+<!-- Create a slider with 3 images using CSS.  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Image Slider</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #eee;
+    }
+
+    .slider {
+      width: 300px;
+      height: 200px;
+      overflow: hidden;
+      position: relative;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    .slides {
+      display: flex;
+      width: 300%; /* 100% for each slide */
+      height: 100%;
+      transition: transform 0.5s ease;
+    }
+
+    .slide {
+      width: 100%;
+      height: 100%;
+      flex-shrink: 0;
+    }
+
+    .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Radio buttons hidden */
+    input[type="radio"] {
+      display: none;
+    }
+
+    /* Slide control logic */
+    #slide1:checked ~ .slides {
+      transform: translateX(0%);
+    }
+
+    #slide2:checked ~ .slides {
+      transform: translateX(-100%);
+    }
+
+    #slide3:checked ~ .slides {
+      transform: translateX(-200%);
+    }
+
+    /* Navigation dots */
+    .navigation {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 10px;
+    }
+
+    .navigation label {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #ccc;
+      cursor: pointer;
+    }
+
+    input[type="radio"]:checked + label {
+      background: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Radio Buttons -->
+  <input type="radio" name="slider" id="slide1" checked>
+  <input type="radio" name="slider" id="slide2">
+  <input type="radio" name="slider" id="slide3">
+
+  <div class="slider">
+    <!-- Slides -->
+    <div class="slides">
+      <div class="slide">
+        <img src="https://c4.wallpaperflare.com/wallpaper/268/649/140/nature-jpg-format-download-1920x1200-wallpaper-preview.jpg" alt="Slide 1">
+      </div>
+      <div class="slide">
+        <img src="https://fileinfo.com/img/ss/xl/jpg_44-2.jpg" alt="Slide 2">
+      </div>
+      <div class="slide">
+        <img src="https://www.paintshoppro.com/static/psp/images/pages/seo/ui-screenshot.jpg" alt="Slide 3">
+      </div>
+    </div>
+
+    <!-- Navigation Dots -->
+    <div class="navigation">
+      <label for="slide1"></label>
+      <label for="slide2"></label>
+      <label for="slide3"></label>
+    </div>
+  </div>
+
+</body>
+</html>

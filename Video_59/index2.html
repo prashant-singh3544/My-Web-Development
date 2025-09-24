@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faulty Calculator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .calculator {
+            border: 1px solid #ccc;
+            padding: 20px;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+        input, button {
+            padding: 8px;
+            margin: 5px 0;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        #result {
+            font-weight: bold;
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #e9e9e9;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <h2>Faulty Calculator</h2>
+        <p>This calculator has a 10% chance to perform wrong operations!</p>
+        
+        <label for="num1">First Number:</label>
+        <input type="number" id="num1" placeholder="Enter first number">
+        
+        <label for="num2">Second Number:</label>
+        <input type="number" id="num2" placeholder="Enter second number">
+        
+        <label for="operation">Operation:</label>
+        <select id="operation">
+            <option value="+">Addition (+)</option>
+            <option value="-">Subtraction (-)</option>
+            <option value="*">Multiplication (*)</option>
+            <option value="/">Division (/)</option>
+        </select>
+        
+        <button onclick="calculate()">Calculate</button>
+        
+        <div id="result">Result will appear here</div>
+    </div>
+
+    <script>
+        function calculate() {
+            // Get input values
+            const num1 = parseFloat(document.getElementById('num1').value);
+            const num2 = parseFloat(document.getElementById('num2').value);
+            const operation = document.getElementById('operation').value;
+            
+            // Validate inputs
+            if (isNaN(num1) || isNaN(num2)) {
+                document.getElementById('result').textContent = "Please enter valid numbers!";
+                return;
+            }
+            
+            let result;
+            const isFaulty = Math.random() < 0.1; // 10% chance of being faulty
+            
+            if (isFaulty) {
+                // Perform wrong operations
+                switch(operation) {
+                    case '+':
+                        result = num1 - num2; // + becomes -
+                        break;
+                    case '-':
+                        result = num1 / num2; // - becomes /
+                        break;
+                    case '*':
+                        result = num1 + num2; // * becomes +
+                        break;
+                    case '/':
+                        result = num1 ** num2; // / becomes **
+                        break;
+                    default:
+                        result = "Invalid operation";
+                }
+                document.getElementById('result').textContent = 
+                    `FAULTY RESULT: ${num1} ${operation} ${num2} = ${result}`;
+            } else {
+                // Perform correct operations
+                switch(operation) {
+                    case '+':
+                        result = num1 + num2;
+                        break;
+                    case '-':
+                        result = num1 - num2;
+                        break;
+                    case '*':
+                        result = num1 * num2;
+                        break;
+                    case '/':
+                        result = num1 / num2;
+                        break;
+                    default:
+                        result = "Invalid operation";
+                }
+                document.getElementById('result').textContent = 
+                    `Correct result: ${num1} ${operation} ${num2} = ${result}`;
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!-- Create a table without tbody using js and now use "view page source button to check " whether it has a tbody or not  -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Table Test</title>
+</head>
+<body>
+
+<div id="table-container"></div>
+
+<script>
+  // Create table and set its border
+  const table = document.createElement('table');
+  table.border = '1';
+
+  // Add a row directly to the table
+  const row = document.createElement('tr');
+  
+  // Add cells to the row
+  const cell1 = document.createElement('td');
+  cell1.textContent = 'Cell 1';
+  const cell2 = document.createElement('td');
+  cell2.textContent = 'Cell 2';
+  
+  // Append cells to row
+  row.appendChild(cell1);
+  row.appendChild(cell2);
+
+  // Append row directly to table (without tbody)
+  table.appendChild(row);
+
+  // Add table to the container
+  document.getElementById('table-container').appendChild(table);
+</script>
+
+</body>
+</html>

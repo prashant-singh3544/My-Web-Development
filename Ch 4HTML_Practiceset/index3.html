@@ -1,0 +1,86 @@
+<!-- Create a table displaying score of cricket players in a match using HTML. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cricket Match Scorecard</title>
+</head>
+<body>
+
+    <!-- Page heading -->
+    <h1>Cricket Match Scorecard</h1>
+
+    <!-- Table begins -->
+    <table border="1" cellpadding="8" cellspacing="0">
+        
+        <!-- Table caption/title -->
+        <caption><strong>Team A Batting</strong></caption>
+        
+        <!-- Table header row -->
+        <thead>
+            <tr>
+                <th>Player Name</th>     <!-- Name of the batsman -->
+                <th>Runs</th>            <!-- Total runs scored -->
+                <th>Balls</th>           <!-- Balls faced -->
+                <th>Fours</th>           <!-- Number of 4s hit -->
+                <th>Sixes</th>           <!-- Number of 6s hit -->
+                <th>Strike Rate</th>     <!-- (Runs/Balls) * 100 -->
+                <th>Status</th>          <!-- Out or Not Out -->
+            </tr>
+        </thead>
+
+        <!-- Table body with player data -->
+        <tbody>
+            <tr>
+                <td>Rohit Sharma</td>
+                <td>72</td>
+                <td>45</td>
+                <td>8</td>
+                <td>2</td>
+                <td>160.00</td>
+                <td>Not Out</td>
+            </tr>
+            <tr>
+                <td>Virat Kohli</td>
+                <td>65</td>
+                <td>50</td>
+                <td>6</td>
+                <td>1</td>
+                <td>130.00</td>
+                <td>Out</td>
+            </tr>
+            <tr>
+                <td>KL Rahul</td>
+                <td>25</td>
+                <td>20</td>
+                <td>3</td>
+                <td>0</td>
+                <td>125.00</td>
+                <td>Out</td>
+            </tr>
+            <tr>
+                <td>Suryakumar Yadav</td>
+                <td>18</td>
+                <td>10</td>
+                <td>2</td>
+                <td>1</td>
+                <td>180.00</td>
+                <td>Not Out</td>
+            </tr>
+        </tbody>
+
+        <!-- Table footer with total runs -->
+        <tfoot>
+            <tr>
+                <td><strong>Total</strong></td>
+                <td><strong>180</strong></td>
+                <td colspan="5"></td> <!-- Empty cells to span the rest of the row -->
+            </tr>
+        </tfoot>
+    </table>
+
+</body>
+</html>
+
+

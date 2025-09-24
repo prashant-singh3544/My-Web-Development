@@ -1,0 +1,42 @@
+<!-- have a look at the MDN CSS reference and and try to play around with few key value CSS rules. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Property Playground</title>
+    <style>
+        .playground {
+            background-color: lightblue;     /* Background color */
+            color: darkblue;                 /* Text color */
+            font-family: 'Arial', sans-serif;/* Font style */
+            font-size: 20px;                 /* Text size */
+            width: 60%;                      /* Width of the box */
+            padding: 20px;                   /* Space inside */
+            margin: 25px auto;               /* Center the box */
+            border: 3px dashed navy;         /* Dashed border */
+            border-radius: 15px;             /* Rounded corners */
+            box-shadow: 5px 5px 15px gray;   /* Shadow effect */
+            text-align: center;              /* Center the text */
+            line-height: 1.6;                /* Line spacing */
+            transition: all 0.5s ease;       /* Smooth effect */
+        }
+
+        /* On hover: try different values */
+        .playground:hover {
+            background-color: coral;
+            color: white;
+            transform: scale(1.05); /* Slight zoom on hover */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="playground">
+        <strong>Hello!</strong><br>
+        This is a fun box using various CSS rules from the MDN reference.<br>
+        Hover over me to see some effects!
+    </div>
+
+</body>
+</html>

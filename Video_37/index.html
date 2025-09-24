@@ -1,0 +1,112 @@
+<!-- simple design layout using html and css. -->
+
+<!DOCTYPE html> <!-- Declares this is an HTML5 document -->
+<html lang="en"> <!-- Start of the HTML document, language is English -->
+
+<head>
+  <meta charset="UTF-8"> <!-- Sets character encoding to UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes layout responsive on mobile -->
+  <title>Simple Layout</title> <!-- Sets the page title shown in browser tab -->
+
+  <style>
+    /* Reset default margins and paddings, and use border-box model for all elements */
+    * {
+      margin: 0; /* Removes default margin */
+      padding: 0; /* Removes default padding */
+      box-sizing: border-box; /* Includes padding and border in width and height */
+    }
+
+    /* General body styling */
+    body {
+      font-family: Arial, sans-serif; /* Sets font type */
+      line-height: 1.6; /* Adds line spacing for better readability */
+      background-color: #f4f4f4; /* Light gray background color */
+    }
+
+    /* Header styles */
+    header {
+      background-color: #333; /* Dark gray background */
+      color: white; /* White text color */
+      padding: 20px; /* Adds space inside header */
+      text-align: center; /* Centers the header text */
+    }
+
+    /* Navigation bar styles */
+    nav {
+      background-color: #444; /* Slightly lighter dark gray background */
+      color: white; /* White text */
+      padding: 10px; /* Padding inside nav bar */
+      text-align: center; /* Centered nav links */
+    }
+
+    nav a {
+      color: white; /* White link text */
+      margin: 0 15px; /* Adds space between links */
+      text-decoration: none; /* Removes underline from links */
+    }
+
+    /* Container for layout columns */
+    .container {
+      display: flex; /* Enables flexbox layout for horizontal arrangement */
+      padding: 20px; /* Padding around the container */
+    }
+
+    /* Main content area */
+    .main-content {
+      flex: 3; /* Takes 3 times the space of sidebar */
+      background: white; /* White background */
+      padding: 20px; /* Padding inside content box */
+      margin-right: 20px; /* Space between main content and sidebar */
+    }
+
+    /* Sidebar area */
+    .sidebar {
+      flex: 1; /* Takes 1 part of the space */
+      background: #ddd; /* Light gray background */
+      padding: 20px; /* Padding inside sidebar */
+    }
+
+    /* Footer styles */
+    footer {
+      background-color: #333; /* Same dark gray as header */
+      color: white; /* White text */
+      text-align: center; /* Centered footer text */
+      padding: 10px; /* Padding inside footer */
+      margin-top: 20px; /* Space above footer */
+    }
+  </style>
+</head>
+
+<body>
+
+  <header> <!-- Page header -->
+    <h1>My Simple Website</h1> <!-- Main heading -->
+  </header>
+
+  <nav> <!-- Navigation bar with links -->
+    <a href="#">Home</a> <!-- Link to homepage -->
+    <a href="#">About</a> <!-- Link to about page -->
+    <a href="#">Services</a> <!-- Link to services page -->
+    <a href="#">Contact</a> <!-- Link to contact page -->
+  </nav>
+
+  <div class="container"> <!-- Main layout container using Flexbox -->
+
+    <div class="main-content"> <!-- Left main section -->
+      <h2>Welcome!</h2> <!-- Section title -->
+      <p>This is the main content area. You can place your articles, text, or images here. It's the largest part of the layout.</p>
+    </div>
+
+    <div class="sidebar"> <!-- Right sidebar section -->
+      <h3>Sidebar</h3> <!-- Sidebar title -->
+      <p>This is the sidebar. It can be used for links, news, ads, or additional info.</p>
+    </div>
+
+  </div>
+
+  <footer> <!-- Footer of the page -->
+    <p>&copy; 2025 My Website. All rights reserved.</p> <!-- Copyright -->
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!-- Choose the background of the page to yellow , red or any other color based on the user input through prompt using js  -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Background Color Changer</title>
+</head>
+<body>
+    <script>
+        // Ask the user to enter a color
+        let color = prompt("Enter a background color (e.g., yellow, red, blue, green):");
+
+        // Optional: Convert input to lowercase for consistency
+        color = color.toLowerCase();
+
+        // Apply the background color
+        document.body.style.backgroundColor = color;
+
+        // Show an alert with the applied color
+        alert("Background color changed to " + color);
+    </script>
+</body>
+</html>

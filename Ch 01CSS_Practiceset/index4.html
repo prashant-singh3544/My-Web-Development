@@ -1,0 +1,42 @@
+<!-- create multiple css class and verify that it all works on the same element.-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multiple CSS Classes</title>
+
+    <style>
+        /* First class: background and text color */
+        .bg-red {
+            background-color: red;
+            color: white;
+        }
+
+        /* Second class: padding and border radius */
+        .box {
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        /* Third class: font and text alignment */
+        .text-center {
+            font-size: 20px;
+            text-align: center;
+        }
+
+        /* Fourth class: margin */
+        .spaced {
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Applying multiple classes to the same element -->
+    <div class="bg-red box text-center spaced">
+        This element uses <strong>multiple CSS classes</strong>.
+    </div>
+
+</body>
+</html>

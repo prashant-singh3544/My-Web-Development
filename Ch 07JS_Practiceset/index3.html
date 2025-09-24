@@ -1,0 +1,48 @@
+<!-- Create a table with 3 children and now change the color of first and the last element by greeen using js  -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Table Row Color Change</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      width: 50%;
+    }
+    td, th {
+      border: 1px solid black;
+      padding: 10px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<div id="table-container"></div>
+
+<script>
+  // Create table
+  const table = document.createElement('table');
+
+  // Create 3 rows
+  for (let i = 1; i <= 3; i++) {
+    const row = document.createElement('tr');
+    const cell = document.createElement('td');
+    cell.textContent = `Row ${i}`;
+    row.appendChild(cell);
+    table.appendChild(row);
+  }
+
+  // Append table to container
+  document.getElementById('table-container').appendChild(table);
+
+  // Get all rows
+  const rows = table.querySelectorAll('tr');
+
+  // Change color of first and last rows to green
+  rows[0].style.color = 'green'; // First row
+  rows[rows.length - 1].style.color = 'green'; // Last row
+</script>
+
+</body>
+</html>

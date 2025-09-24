@@ -1,0 +1,36 @@
+<!-- In the previous question use the confirm to ask the user if he wants to see the prompt again using javascript  -->
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Can You Drive?</title>
+</head>
+<body>
+    <h1>Driving Eligibility Checker</h1>
+
+    <script>
+        let again = true;
+
+        while (again) {
+            let age = prompt("Please enter your age:");
+            age = Number(age);
+
+            if (isNaN(age)) {
+                alert("That's not a valid number. Please enter a valid age.");
+            } else {
+                if (age >= 18) {
+                    alert("Yes, you can drive!");
+                } else {
+                    alert("Sorry, you are not allowed to drive yet.");
+                }
+            }
+
+            again = confirm("Do you want to check again?");
+        }
+
+        alert("Thank you! Drive safe 🚗");
+    </script>
+</body>
+</html>

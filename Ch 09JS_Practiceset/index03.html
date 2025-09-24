@@ -1,0 +1,36 @@
+<!-- Create a promise which rejects after 3 seconds use an async/await to gets its value . Use a try catch  to handle its error  -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Promise Reject After 3 Seconds</title>
+</head>
+<body>
+
+<script>
+  // Function that returns a Promise which rejects after 3 seconds
+  function rejectAfter3Seconds() {
+    return new Promise((_, reject) => {
+      setTimeout(() => {
+        reject(new Error('Promise rejected after 3 seconds'));
+      }, 3000);
+    });
+  }
+
+  // Async function to handle the rejection using try...catch
+  async function handleRejection() {
+    try {
+      const result = await rejectAfter3Seconds();
+      console.log('This will not be printed:', result);
+    } catch (error) {
+      console.error('Caught an error:', error.message);
+      alert('Error: ' + error.message);
+    }
+  }
+
+  // Call the async function
+  handleRejection();
+</script>
+
+</body>
+</html>

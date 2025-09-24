@@ -1,0 +1,71 @@
+<!-- add borders and margins to the Question 1. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"> <!-- Character encoding -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsive view -->
+  <title>Website Layout with Borders</title>
+  <style>
+    /* Reset browser default spacing and include padding/border in width */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif; /* Set global font */
+      background-color: #f2f2f2; /* Light gray background */
+      margin: 20px; /* Margin around the whole body */
+    }
+
+    .header {
+      background-color: #4CAF50; /* Green background */
+      color: white; /* White text */
+      padding: 20px; /* Inner space */
+      text-align: center; /* Centered text */
+      border: 2px solid #2e7d32; /* Solid dark green border */
+      margin-bottom: 20px; /* Space below the header */
+    }
+
+    .content {
+      background-color: white; /* White box */
+      padding: 20px; /* Inner space */
+      margin-bottom: 20px; /* Space below the content box */
+      border: 2px solid #ccc; /* Light gray border */
+      border-radius: 8px; /* Rounded corners */
+      box-shadow: 0 0 10px rgba(0,0,0,0.1); /* Slight shadow */
+    }
+
+    .footer {
+      background-color: #333; /* Dark footer */
+      color: white; /* White text */
+      text-align: center; /* Centered text */
+      padding: 15px; /* Inner space */
+      border: 2px solid #222; /* Border for footer */
+      margin-top: 20px; /* Space above the footer */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Box -->
+  <div class="header">
+    <h1>My Website</h1> <!-- Website title -->
+    <p>Welcome to my simple layout</p> <!-- Description text -->
+  </div>
+
+  <!-- Main Content Box -->
+  <div class="content">
+    <h2>Content Area</h2>
+    <p>This is the main content of the website. It includes text, images, or any elements you want to add.</p>
+  </div>
+
+  <!-- Footer Box -->
+  <div class="footer">
+    <p>&copy; 2025 My Website. All rights reserved.</p>
+  </div>
+
+</body>
+</html>
